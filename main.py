@@ -10,7 +10,7 @@ print(os.listdir('Images'))
 from model import *
     
 # Инициализация бота с использованием его токена
-bot = telebot.TeleBot("7772958916:AAGtRoiZp03aoYBH37uaN5fQq7j1OvEnCzM")
+bot = telebot.TeleBot("")
     
 # Обработчик команды '/start' и '/hello'
 @bot.message_handler(commands=['start'])
@@ -63,4 +63,5 @@ def get_photo(message):
 
     
 # Запуск бота
+
 bot.polling()
